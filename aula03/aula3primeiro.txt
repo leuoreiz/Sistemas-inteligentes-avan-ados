@@ -1,0 +1,10 @@
+Implementar uma classe capaz de normalizar dados conforme os métodos citados em sala:
+
+MimMax Scaler
+Label Encoding
+One Hot Encodig
+Deve-se implementar os métodos de reversão também
+
+A classe deve ser reaproveitável
+
+Utilizar o arquivo dados_normalizar.csv (na pasta da aula 3) para testar seu código.
